@@ -1,0 +1,37 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Other/File.java to edit this template
+ */
+
+/**
+ *
+ * @author ASUS
+ */
+import javax.swing.JOptionPane;
+
+public class VisualLuasPersegiPanjang {
+
+    public static void main(String[] args) {
+        // Langkah 2: Deklarasi variabel dengan tipe data yang diminta
+        byte panjang;
+        byte lebar;
+        short luas;
+
+        // Langkah 3: Input Visual menggunakan JOptionPane
+        // Kita gunakan Integer.parseInt untuk mengubah input teks menjadi angka
+        String inputPanjang = JOptionPane.showInputDialog(null, "Nilai Panjang:", "Input", JOptionPane.QUESTION_MESSAGE);
+        panjang = Byte.parseByte(inputPanjang);
+
+        String inputLebar = JOptionPane.showInputDialog(null, "Nilai Lebar:", "Input", JOptionPane.QUESTION_MESSAGE);
+        lebar = Byte.parseByte(inputLebar);
+
+        // Menghitung luas
+        luas = (short) (panjang * lebar);
+
+        // Output Visual menggunakan JOptionPane
+        String pesan = "luas = panjang x lebar = " + panjang + " x " + lebar + " = " + luas;
+        JOptionPane.showMessageDialog(null, pesan, "Message", JOptionPane.INFORMATION_MESSAGE);
+    
+       }
+}
+
